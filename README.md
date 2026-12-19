@@ -66,7 +66,7 @@ Programmer who mainly works with **Unreal Engine**, **Unity** and **ROBLOX**.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/E06C9F/pigucodes" alt="Contribution calendar" />
+  <img width="100%" src="https://raw.githubusercontent.com/pigucodes/pigucodes/output/snake.svg" alt="Contribution snake" />
 </p>
 
 ---
