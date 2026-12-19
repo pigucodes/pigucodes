@@ -66,7 +66,7 @@ Programmer who mainly works with **Unreal Engine**, **Unity** and **ROBLOX**.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pigucodes&bg_color=0D1117&color=2DD4BF&line=E06C9F&point=FFFFFF&area=true&area_color=E06C9F&hide_border=true" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/E06C9F/pigucodes" alt="Contribution calendar" />
 </p>
 
 ---
